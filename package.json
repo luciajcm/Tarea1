@@ -1,0 +1,13 @@
+{
+  "name": "mi-api-nodejs-sqlite",
+  "version": "1.0.0",
+  "description": "API REST con Node.js y SQLite3",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
